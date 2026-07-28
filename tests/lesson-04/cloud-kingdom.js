@@ -1,10 +1,12 @@
 let powerUp = "mushroom";
+let effect ='';
 if (powerUp === "mushroom") {
-  console.log("Mario becomes Super !");
+  effect = "Mario becomes Super !";
 } else if (powerUp === "flower") {
-  console.log("Mario can shoot fireballs!");
-} else if (powerUP === "star") {
-  console.log("Mario is invicible");
+  effect = "Mario can shoot fireballs!";
+} else if (powerUp === "star") {
+  effect = "Mario is invicible";
 } else {
-  console.log("Unknow power-up!");
+  effect = "Unknown power-up!";
 }
+console.log(effect);
