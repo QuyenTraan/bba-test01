@@ -5,23 +5,16 @@ function createCharacters() {
     { name: "Peach", level: 12, health: 500 },
   ];
 
-  const charactersPowerUp = [];
-  const possibleWinners = [];
-
-  for (let i = 0; i < characters.length; i++) {
-    const character = {
-      name: characters[i].name.toUpperCase(),
-      level: characters[i].level * 2,
-      health: characters[i].health * 3,
+  const charactersPowerUp = characters.map(char => {
+    return {
+      name: char.name.toUpperCase(),
+      level: char.level * 2,
+      health: char.health * 3,
     };
+  });
 
-    charactersPowerUp.push(character);
-
-    if (character.health > 1000) {
-      possibleWinners.push(character);
-    }
-  }
-
+  
+  const possibleWinners = charactersPowerUp.filter(char => char.health > 1000);
 
   console.log("Characters Power Up:", charactersPowerUp);
   console.log("Possible Winners:", possibleWinners);
